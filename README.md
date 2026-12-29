@@ -117,4 +117,39 @@ For the up-to-date map of the A.I.M. Ecosystem, please visit the **[aim-ecosyste
 <!-- AIM_ECOSYSTEM_END -->
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
-☕ **Support the project:** [Buy Me a Coffee](https://buymeacoffee.com/brianv1981)
+
+---
+
+<!-- AIM_COFFEE_START -->
+## ☕ Built by One Person — Not a SaaS
+
+> **Own your stack. Don’t rent a seat.**
+
+I’m a solo developer — no corporate budget, no VC runway, no product team. I build and ship the **A.I.M. Ecosystem** in the open so more of us can own our stack instead of renting every layer until the terms change.
+
+| Principle | What It Means Here |
+| :--- | :--- |
+| **Own your stack. Don’t rent a seat.** | Local, open-source infrastructure beats another meter, seat fee, or feature gate. |
+| **Ask, don’t thrash.** | Agents should consult the Operator, their tools, and shared memory instead of blindly thrashing a repo until something sticks. |
+
+**Why this stays open source:**
+
+- **Paywall fatigue & rug-pulls are real.** Too many of us have built a daily workflow only to watch the good parts get metered, gated, or deprecated because someone else’s roadmap shifted. When a tool you rely on stops being *yours*, you rebuild — locally and portably.
+- **“Just $X/seat/month” adds up fast.** Multiply that across every CLI, model host, browser, and dashboard, and independence dies by a thousand subscriptions.
+- **Hope, not hype.** Share the wrenches. Keep the soul of the stack on your own machine.
+
+**Apache-2.0** means you can self-host, audit, fork, and walk away with the code — with clear patent and brand boundaries (see [LICENSE](LICENSE) and [NOTICE](NOTICE)). If these tools save you time or seat fees, a coffee is optional gratitude — never required access:
+
+<p align="center">
+  <a href="https://buymeacoffee.com/brianv1981" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="44" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/BrianV1981/aim-connect" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/FLAGSHIP_COCKPIT-AIM--Connect-00FFA3?style=for-the-badge&logo=github&logoColor=050505&labelColor=050505" alt="AIM-Connect on GitHub" height="44" />
+  </a>
+</p>
+<p align="center">
+  <sub>Explore the flagship browser/mobile AI fleet cockpit: <a href="https://github.com/BrianV1981/aim-connect"><strong>AIM-Connect</strong></a> · <a href="https://brianv1981.github.io/aim-connect/"><strong>Live Interactive Demo</strong></a> · <a href="https://github.com/BrianV1981/aim-ecosystem"><strong>Full A.I.M. Ecosystem</strong></a></sub>
+</p>
+<!-- AIM_COFFEE_END -->
