@@ -116,5 +116,5 @@ With this configuration in place, running **Workspace: Restore Tmux State** afte
 For the up-to-date map of the A.I.M. Ecosystem, please visit the **[aim-ecosystem](https://github.com/BrianV1981/aim-ecosystem)** repository or the flagship OS, **[aim-joshua](https://github.com/BrianV1981/aim-joshua)**.
 <!-- AIM_ECOSYSTEM_END -->
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 ☕ **Support the project:** [Buy Me a Coffee](https://buymeacoffee.com/brianv1981)
